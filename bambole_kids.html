@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bambolê Kids — Moda Infantil</title>
+  <meta name="description" content="Bambolê Kids — Roupinhas confortáveis e coloridas para bebês e crianças. Entre no nosso WhatsApp e confira as novidades!" />
+  <style>
+    :root{
+      --red: #e11d48;
+      --blue: #075985;
+      --yellow: #fbbf24;
+      --green: #16a34a;
+      --bg: #fffaf0;
+      --text: #0f172a;
+      --muted: #475569;
+      --card: #ffffff;
+    }
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial; margin:0; color:var(--text); background:linear-gradient(180deg,#fff 0%, #f8fafc 100%);}
+    a{color:inherit; text-decoration:none}
+    .container{max-width:1100px; margin:0 auto; padding:24px;}
+    header{display:flex; align-items:center; justify-content:space-between; padding:16px; background:var(--red); color:#fff; border-radius:8px;}
+    .brand{display:flex; align-items:center; gap:12px}
+    .logo{width:56px; height:56px; border-radius:50%; background:var(--yellow); color:var(--red); display:flex; align-items:center; justify-content:center; font-weight:700; font-size:18px}
+    .nav a{margin-left:12px; padding:8px 12px; border-radius:6px; background:rgba(255,255,255,0.08); color:#fff}
+    .hero{display:grid; grid-template-columns:1fr; gap:18px; align-items:center; margin:28px 0;}
+    @media(min-width:900px){ .hero{grid-template-columns:1fr 1fr} }
+    .hero h1{font-size:28px; margin:0 0 8px; color:var(--blue)}
+    .hero p{margin:0 0 16px; color:var(--muted)}
+    .btn{display:inline-block;padding:12px 18px;border-radius:8px;font-weight:600}
+    .btn-whatsapp{background:var(--green); color:white}
+    .btn-ghost{border:2px solid var(--blue); color:var(--blue); background:transparent}
+    .card{background:var(--card); border-radius:12px; padding:12px; box-shadow: 0 6px 18px rgba(2,6,23,0.06);}
+    .products{display:grid; grid-template-columns:repeat(1,1fr); gap:16px; margin-top:18px;}
+    @media(min-width:640px){ .products{grid-template-columns:repeat(2,1fr)} }
+    @media(min-width:1024px){ .products{grid-template-columns:repeat(3,1fr)} }
+    .product img{width:100%; height:240px; object-fit:cover; border-radius:8px}
+    .product h4{margin:8px 0 4px; color:var(--blue)}
+    .price{font-weight:700; color:var(--red)}
+    footer{margin-top:28px; padding:18px; background:var(--blue); color:white; border-radius:8px}
+    .badge{display:inline-flex; align-items:center; gap:8px; padding:6px 10px; background:var(--yellow); color:var(--red); border-radius:999px; font-weight:700}
+    .features{display:flex; gap:12px; margin-top:12px; flex-wrap:wrap}
+    .feature{background:#fff; color:var(--muted); padding:10px 12px; border-radius:8px; font-size:14px}
+    .faq{display:grid; gap:10px; margin-top:16px}
+    .faq-item{background:#fff; padding:12px; border-radius:8px}
+    .small{font-size:13px; color:var(--muted)}
+    .gallery{display:grid; grid-template-columns:repeat(2,1fr); gap:8px; margin-top:12px}
+    @media(min-width:640px){ .gallery{grid-template-columns:repeat(4,1fr)} }
+    .gallery img{width:100%; height:110px; object-fit:cover; border-radius:8px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">BK</div>
+        <div>
+          <div style="font-weight:800">Bambolê Kids</div>
+          <div class="small">Moda infantil — Bebês e crianças</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a class="small" href="#produtos">Produtos</a>
+        <a class="small" href="#como-comprar">Como comprar</a>
+        <a class="btn btn-whatsapp" href="https://wa.me/554998213459" target="_blank" rel="noopener">Entrar no WhatsApp</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="card">
+          <span class="badge">Novidades</span>
+          <h1>Bambolê Kids — Roupinhas cheias de cor e alegria</h1>
+          <p>Peças confortáveis e estilosas, pensadas para o conforto dos pequenos e praticidade dos pais. Entre no nosso grupo do WhatsApp para ver fotos, vídeos e ofertas exclusivas.</p>
+          <div style="margin-top:12px">
+            <a class="btn btn-whatsapp" href="https://wa.me/554998213459" target="_blank" rel="noopener">Entrar no WhatsApp</a>
+            <a class="btn btn-ghost" href="#produtos" style="margin-left:8px">Ver produtos</a>
+          </div>
+          <div class="features" aria-hidden="true">
+            <div class="feature">Envio para todo o Brasil</div>
+            <div class="feature">Tamanhos 0 a 8 anos</div>
+            <div class="feature">Troca fácil em até 7 dias</div>
+          </div>
+        </div>
+
+        <div class="card" style="display:flex; align-items:center; justify-content:center; border:4px solid var(--yellow)">
+          <img alt="Banner Bambolê Kids" src="https://via.placeholder.com/720x520.png?text=Bambol%C3%AA+Kids" style="width:100%; max-width:520px; border-radius:8px" />
+        </div>
+      </section>
+
+      <section id="produtos">
+        <div style="display:flex; align-items:center; justify-content:space-between">
+          <h2 style="margin:0; color:var(--red)">Produtos em destaque</h2>
+          <div class="small">Clique em "Entrar no WhatsApp" para ver mais</div>
+        </div>
+
+        <div class="products" role="list">
+          <article class="card product" role="listitem">
+            <img src="https://via.placeholder.com/800x800.png?text=Conjunto+Colorido" alt="Conjunto Colorido — Bambolê Kids" />
+            <h4>Conjunto Colorido</h4>
+            <div class="small">Tamanhos: 0-2 anos</div>
+            <div style="margin-top:10px; display:flex; justify-content:space-between; align-items:center">
+              <div class="price">R$ 59,90</div>
+              <a class="btn btn-whatsapp" href="https://wa.me/554998213459" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+            </div>
+          </article>
+
+          <article class="card product" role="listitem">
+            <img src="https://via.placeholder.com/800x800.png?text=Vestido+Estampado" alt="Vestido Estampado — Bambolê Kids" />
+            <h4>Vestido Estampado</h4>
+            <div class="small">Tamanhos: 2-6 anos</div>
+            <div style="margin-top:10px; display:flex; justify-content:space-between; align-items:center">
+              <div class="price">R$ 79,90</div>
+              <a class="btn btn-whatsapp" href="https://wa.me/554998213459" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+            </div>
+          </article>
+
+          <article class="card product" role="listitem">
+            <img src="https://via.placeholder.com/800x800.png?text=Conjunto+Casual+Azul" alt="Conjunto Casual Azul — Bambolê Kids" />
+            <h4>Conjunto Casual Azul</h4>
+            <div class="small">Tamanhos: 3-8 anos</div>
+            <div style="margin-top:10px; display:flex; justify-content:space-between; align-items:center">
+              <div class="price">R$ 69,90</div>
+              <a class="btn btn-whatsapp" href="https://wa.me/554998213459" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="como-comprar" style="margin-top:22px">
+        <div class="card">
+          <h3 style="margin-top:0; color:var(--blue)">Como comprar</h3>
+          <ol class="small" style="margin:8px 0 0 18px; padding:0">
+            <li>Entre no nosso grupo do WhatsApp clicando em "Entrar no WhatsApp".</li>
+            <li>Peça fotos e informe o tamanho desejado.</li>
+            <li>Combinamos pagamento (Pix ou transferência) e confirmamos o pedido.</li>
+            <li>Enviamos código de rastreio assim que o pedido for postado.</li>
+          </ol>
+        </div>
+
+        <div class="faq" style="margin-top:14px">
+          <div class="faq-item card">
+            <strong>Como funciona a troca?</strong>
+            <div class="small" style="margin-top:6px">Troca em até 7 dias após o recebimento. Converse com a gente no WhatsApp.</div>
+          </div>
+          <div class="faq-item card">
+            <strong>Quais formas de pagamento?</strong>
+            <div class="small" style="margin-top:6px">Pix, transferência ou depósito. Confirmado o pagamento, embalamos e enviamos.</div>
+          </div>
+        </div>
+      </section>
+
+      <section style="margin-top:18px">
+        <h3 style="color:var(--red)">Galeria</h3>
+        <div class="gallery">
+          <img src="https://via.placeholder.com/400x400.png?text=Foto+1" alt="foto1" />
+          <img src="https://via.placeholder.com/400x400.png?text=Foto+2" alt="foto2" />
+          <img src="https://via.placeholder.com/400x400.png?text=Foto+3" alt="foto3" />
+          <img src="https://via.placeholder.com/400x400.png?text=Foto+4" alt="foto4" />
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap">
+        <div>
+          <div style="font-weight:800">Bambolê Kids</div>
+          <div class="small" style="color:var(--yellow)">Moda infantil • Bebês e crianças</div>
+        </div>
+        <div style="display:flex; gap:8px; align-items:center">
+          <a class="btn btn-whatsapp" href="https://wa.me/554998213459" target="_blank" rel="noopener">Abrir WhatsApp</a>
+          <a class="small" href="#" style="color:var(--yellow)">Política de troca</a>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top:12px; font-size:12px; color:#fde68a">© 2025 Bambolê Kids — Todos os direitos reservados</div>
+    </footer>
+  </div>
+</body>
+</html>
